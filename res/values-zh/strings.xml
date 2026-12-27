@@ -1,0 +1,19 @@
+<resources>
+    <string name="voice">语音直达</string>
+    <string name="tile">语音直达</string>
+    <string name="guide">使用指南</string>
+    <string name="failed">未能唤起助理，请长按 AssistKey 图标打开「使用指南」</string>
+    <string name="intro">选择 ChatGPT 等数字助理后，轻点应用图标就能唤起它。</string>
+    <string name="defaults">选择默认数字助理</string>
+    <string name="test">试一试</string>
+    <string name="quick">快捷入口</string>
+    <string name="pin">添加「语音直达」到桌面</string>
+    <string name="add">添加控制中心磁贴</string>
+    <string name="added">控制中心已有此磁贴</string>
+    <string name="manual">请编辑控制中心，将「语音直达」拖到常用区域</string>
+    <string name="search">请在系统设置里搜索「数字助理」</string>
+    <string name="nopin">试试长按应用图标，拖动「语音直达」到桌面</string>
+    <string name="keys">电源键与侧键</string>
+    <string name="hints">如果系统允许把长按电源键设为「数字助理」，直接选择即可。自定义按键优先选应用服务里的「语音直达」，也可以绑定 AssistKey 应用。系统锁定给原厂助手的按键无法在这里改绑。</string>
+    <string name="privacy">AssistKey 不申请权限。麦克风和系统允许提供的屏幕信息由你选定的助理处理。</string>
+</resources>
