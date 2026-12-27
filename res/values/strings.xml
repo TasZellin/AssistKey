@@ -1,0 +1,20 @@
+<resources>
+    <string name="app" translatable="false">AssistKey</string>
+    <string name="voice">Voice shortcut</string>
+    <string name="tile">AssistKey</string>
+    <string name="guide">Setup</string>
+    <string name="failed">No assistant opened. Hold the AssistKey icon and tap Setup.</string>
+    <string name="intro">Choose a digital assistant like ChatGPT. Tap the app icon anytime to launch it.</string>
+    <string name="defaults">Choose default assistant</string>
+    <string name="test">Try it now</string>
+    <string name="quick">Quick access</string>
+    <string name="pin">Pin voice shortcut</string>
+    <string name="add">Add Quick Settings tile</string>
+    <string name="added">The tile is already available.</string>
+    <string name="manual">Edit Quick Settings and drag AssistKey into the active area.</string>
+    <string name="search">In Settings, search for “digital assistant”.</string>
+    <string name="nopin">Hold the app icon, then drag Voice shortcut to your home screen if supported.</string>
+    <string name="keys">Power and side keys</string>
+    <string name="hints">If your phone offers “Digital assistant” for a long press, select it. For a custom key, choose Voice shortcut under app services, or select AssistKey under apps. A key locked to the built-in assistant cannot be reassigned here.</string>
+    <string name="privacy">AssistKey requests no permissions. The assistant you choose handles the microphone and any screen context allowed by Android.</string>
+</resources>
