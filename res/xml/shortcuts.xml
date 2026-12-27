@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="guide" android:shortcutShortLabel="@string/guide"
+        android:icon="@drawable/ic_assist">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.taszellin.assistkey"
+            android:targetClass="io.github.taszellin.assistkey.GuideActivity"/>
+    </shortcut>
+</shortcuts>
